@@ -32,4 +32,4 @@ Charte Maison 2K, comme le CRM : Blood Red #6C0F0F (accent, boutons), Alabastre 
 
 ## À compléter
 - Photos des pièces : un cadran au trait sert de repère en attendant.
-- Hébergement : [À COMPLÉTER].
+- Hébergement : GitHub Pages, https://zinoski.github.io/maison2k-horlogerie/ (dépôt public zinoski/maison2k-horlogerie). Chaque envoi sur `main` republie le site.

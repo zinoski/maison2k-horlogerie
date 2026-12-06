@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  /* Charte Maison 2K : Blood Red, Alabastre, Noir, Helvetica (alignée sur le CRM Maison 2K) */
+  --font-titre: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  --color-fond: #E6ECE4;       /* Alabastre : fond */
+  --color-papier: #F4F6F2;     /* cartes */
+  --color-blanc: #FFFFFF;      /* champs, survol */
+  --color-ligne: #CBD2C8;      /* filets neutres */
+  --color-encre: #111111;      /* Noir : texte principal */
+  --color-gris: #5E625C;       /* texte secondaire (AA sur alabastre) */
+  --color-gris-c: #646862;     /* texte tertiaire (AA sur alabastre) */
+  --color-rouge: #6C0F0F;      /* Blood Red : accent, CTA, VIP */
+  --color-rouge-f: #560B0B;    /* Blood Red foncé : survol */
+  --color-alerte: #9A2A1E;     /* alerte */
+  --color-ok: #2F5D3A;         /* validé */
+
+  --ease-velours: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+@layer base {
+  html { background: var(--color-fond); color: var(--color-encre); -webkit-text-size-adjust: 100%; }
+  body { font-family: var(--font-sans); font-size: 14px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  ::selection { background: rgba(108, 15, 15, 0.18); }
+  :focus-visible { outline: 2px solid var(--color-rouge); outline-offset: 2px; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+}
+
+@utility filet { border: 1px solid var(--color-ligne); }
+@utility filet-b { border-bottom: 1px solid var(--color-ligne); }
+@utility filet-t { border-top: 1px solid var(--color-ligne); }
+@utility trait { border: 1px solid rgba(17, 17, 17, 0.08); }
+@utility trait-b { border-bottom: 1px solid rgba(17, 17, 17, 0.08); }
+@utility chiffres { font-variant-numeric: tabular-nums lining-nums; }
+@utility etiquette { font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-gris); font-weight: 500; }
+
+@keyframes glisse { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+.tiroir-entree { animation: glisse 320ms var(--ease-velours); }
+.font-titre { font-weight: 500; letter-spacing: -0.015em; }
